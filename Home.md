@@ -1,1 +1,3 @@
-Welcome to the Admin3 wiki!
+# Contributeurs:
+Thomas Deceuninck
+Louis Lombaert
