@@ -6,12 +6,15 @@ Pour commencer, il faut désactiver les fonctionnalités HA et DRS de notre clus
 ![image](https://i.goopics.net/sw3vpk.png)
 
 Un fois dans l’onglet « vSphere DRS », cliquer sur modifier, puis désactiver le vSphere DRS.
+
 ![image](https://i.goopics.net/l2e0t7.png)
  
 Rendez-vous ensuite dans Disponibilité vSphere. 
+
 ![image](https://i.goopics.net/z0bvit.png)
  
 Désactiver vSphere HA
+
 ![image](https://i.goopics.net/205jnt.png)
  
 # Création du LUN iSCSI
