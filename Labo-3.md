@@ -73,6 +73,7 @@ Rendez-vous ensuite dans Associated Targets
 ![image](https://i.goopics.net/77ot55.png)
  
 Cliquez sur ADD, remplissez les champs comme suit, avec le target que nous avons créé et notre extent. Puis cliquez sur submit.
+
 ![image](https://i.goopics.net/umkpih.png)
  
 
