@@ -20,9 +20,11 @@ Désactiver vSphere HA
 Rendez-vous ensuite sur l’interface TrueNas : 	https://truenas.ephec-ti.labo/ 
 Créer un volume. 
 Allez dans storage -> pool
-![image](https://i.goopics.net/4vboet.png)  
+![image](https://i.goopics.net/4vboet.png) 
+ 
 Sur SAN Students -> cliquez sur add Zvol
-![image](https://i.goopics.net/thtrpo.png)  
+![image](https://i.goopics.net/thtrpo.png) 
+ 
 - Nom : datastore-1.1
 - Taille : 250GiB
 ![image](https://i.goopics.net/7oo1ep.png) 	 
@@ -73,6 +75,7 @@ Ajoutez un adaptateur ISCSI
 
 Cliquez sur ACTIONS en bas à côté de authentification, puis cliquez sur modifier
 ![image](https://i.goopics.net/ggfez2.png)
+
 ![image](https://i.goopics.net/8fslu5.png)
  
 Rendez-vous ensuite dans l’onglet Découvert dynamique, cliquez sur Ajouter et taper le fqdn du serveur truenas
@@ -112,4 +115,4 @@ Cliquez sur ‘modifier uniquement la ressource de calcul
 Sélectionnez ensuite l’hôte vers lequel vous voulez migrer la VM
 Gardez les autres options par défaut 
 
-Bibliographie :
+# Bibliographie :
