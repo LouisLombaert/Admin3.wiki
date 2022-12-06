@@ -1,0 +1,29 @@
+# 1.	Pré-requis
+
+Afin de réaliser ce labo, nous devons faire quelques modification réseau sur notre sur notre infrastructure.  
+
+* Commencez par vous rendre sur le vCenter : https://vcenter.ephec-ti.lab/
+* Démarrer la console de la VM
+
+![image](https://i.goopics.net/6m7x12.png)
+
+* Une fois dans la console, modifiez les configuration (F2), puis changez le vlan par le 101.
+![image](https://i.goopics.net/8ponue.png)
+![image](https://i.goopics.net/72v9xn.png)
+![image](https://i.goopics.net/ggy4g3.png)
+
+* Dans le vCenter, modifiez les paramètres de la VM. Changez adaptateur réseaux afin d’avoir EsxStudents
+
+![image](https://i.goopics.net/1oaxtd.png)
+![image](https://i.goopics.net/pygllr.png)
+
+* Tapez l’addresse ip de l’esx dans votre moteur de recherche. Logez-vous. Ensuite, rendez-vous dans ‘Networking’ (Mise en réseau). Cliquer sur ‘VM Network’, puis ‘edit settings’ et modifiez les paramètres comme suit (modifiez le VLAN ID par 103 et acceptez les 3 paramètres de sécurité):
+
+![image](https://i.goopics.net/u7ktjd.png)
+![image](https://i.goopics.net/m682g7.png)
+
+# 2. Installation d’un Domain Controller sur Windows Server
+
+Créez une nouvelle machine virtuelle. Attribuez-lui 2 cœurs, 2Go de RAM, 60Go de disque et choisissez l’ISO disponible dans le datastore. [lien pour créer une esx](https://github.com/LouisLombaert/Admin3/wiki/Rapport-labo-2).
+
+Lors de l’installation, choisissez la version standard de Windows Server avec l’option « Desktop Expérience » afin de bénéficier d’une interface graphique.
