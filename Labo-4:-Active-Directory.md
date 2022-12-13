@@ -27,3 +27,6 @@ Afin de réaliser ce labo, nous devons faire quelques modification réseau sur n
 Créez une nouvelle machine virtuelle. Attribuez-lui 2 cœurs, 2Go de RAM, 60Go de disque et choisissez l’ISO disponible dans le datastore. [lien pour créer une esx](https://github.com/LouisLombaert/Admin3/wiki/Rapport-labo-2).
 
 Lors de l’installation, choisissez la version standard de Windows Server avec l’option « Desktop Expérience » afin de bénéficier d’une interface graphique.
+
+- Installation de VMware Tools
+Dans le vCenter, cliquez sur vôtre machine nouvellement créer, puis cliquer sur 'Instalation de VMware Tools.
