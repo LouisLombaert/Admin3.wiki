@@ -21,7 +21,7 @@ Afin de réaliser ce labo, nous devons faire quelques modification réseau sur n
 
 ![image](https://i.goopics.net/f5ecnx.png)
 ![image](https://i.goopics.net/oh2bno.png)
-![image](https://i.goopics.net/m682g7.png)
+![image](https://i.goopics.net/day2u4.png)
 
 # 2. Installation d’un Domain Controller sur Windows Server
 
