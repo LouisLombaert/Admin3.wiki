@@ -20,6 +20,7 @@ Afin de réaliser ce labo, nous devons faire quelques modification réseau sur n
 * Tapez l’addresse ip de l’esx dans votre moteur de recherche. Logez-vous. Ensuite, rendez-vous dans ‘Networking’ (Mise en réseau). Cliquer sur ‘VM Network’, puis ‘edit settings’ et modifiez les paramètres comme suit (modifiez le VLAN ID par 103 et acceptez les 3 paramètres de sécurité):
 
 ![image](https://i.goopics.net/f5ecnx.png)
+![image](https://i.goopics.net/oh2bno.png)
 ![image](https://i.goopics.net/m682g7.png)
 
 # 2. Installation d’un Domain Controller sur Windows Server
