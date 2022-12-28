@@ -30,6 +30,8 @@ Afin de réaliser ce labo, nous devons faire quelques modification réseau sur n
 
 # 2. Installation d’un Domain Controller sur Windows Server
 
+## Création de la VM
+
 Créez une nouvelle machine virtuelle. Attribuez-lui 2 cœurs, 2Go de RAM, 60Go de disque et choisissez l’ISO disponible dans le datastore (SERVER_EVAL_x64FRE_en-us.iso). [lien pour créer une esx](https://github.com/LouisLombaert/Admin3/wiki/Rapport-labo-2).
 
 ![image](https://i.goopics.net/1bmtej.png)
@@ -37,6 +39,8 @@ Créez une nouvelle machine virtuelle. Attribuez-lui 2 cœurs, 2Go de RAM, 60Go 
 ![image](https://i.goopics.net/ualmyb.png)
 
 * cliquez sur "finish"
+
+## Installation
 
 Lors de l’installation, choisissez la version standard de Windows Server avec l’option « Desktop Expérience » afin de bénéficier d’une interface graphique.
 
