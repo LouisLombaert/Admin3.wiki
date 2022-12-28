@@ -23,6 +23,11 @@ Afin de réaliser ce labo, nous devons faire quelques modification réseau sur n
 ![image](https://i.goopics.net/oh2bno.png)
 ![image](https://i.goopics.net/day2u4.png)
 
+* Modifiez également votre vSwitch afin d'accepter les trois paramètres de sécurités:
+
+![image](https://i.goopics.net/fk1qd1.png)
+![image](https://i.goopics.net/cpl467.png)
+
 # 2. Installation d’un Domain Controller sur Windows Server
 
 Créez une nouvelle machine virtuelle. Attribuez-lui 2 cœurs, 2Go de RAM, 60Go de disque et choisissez l’ISO disponible dans le datastore. [lien pour créer une esx](https://github.com/LouisLombaert/Admin3/wiki/Rapport-labo-2).
