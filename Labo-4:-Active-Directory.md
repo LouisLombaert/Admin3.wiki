@@ -45,17 +45,18 @@ Créez une nouvelle machine virtuelle. Attribuez-lui 2 cœurs, 2Go de RAM, 60Go 
 Lors de l’installation, choisissez la version standard de Windows Server avec l’option « Desktop Expérience » afin de bénéficier d’une interface graphique.
 
 - Installation de VMware Tools
-! attention, afin de mettre sous tension, il faut activer la virtualisation au se invités sur l'ESX hôte 
+
+- ! Attention, afin de mettre sous tension, il faut activer la virtualisation au se invités sur l'ESX hôte 
 
 ![image](https://i.goopics.net/4lzj8b.png)
 ![image](https://i.goopics.net/wr3ama.png)
 
 il faut arrêter l'ESX afin de modifier ce paramètre, redémarrez-le un fois cette opération faite.
 
-Dans le vCenter, cliquez sur vôtre machine nouvellement créer, puis cliquer sur 'Instalation de VMware Tools'.
+- Dans le vCenter, cliquez sur vôtre machine nouvellement créer, puis cliquer sur 'Instalation de VMware Tools'.
 
 ![image](https://i.goopics.net/srnrsu.png)
 
-Démarer ensuite la machine virtuelle (DC-1.1). Lors de l'installation, choisissez la version standard avec "Desktop Experience"
+- Démarer ensuite la machine virtuelle (DC-1.1). Lors de l'installation, choisissez la version standard avec "Desktop Experience"
 
 ![image](https://i.goopics.net/rflin7.png)
