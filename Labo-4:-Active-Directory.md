@@ -101,4 +101,48 @@ Laissez le reste des options par défaut
 ![image](https://i.goopics.net/v11vei.png)
 ![image](https://i.goopics.net/3pima4.png)
 
-Gardez les autres options par défaut, puis cliquez sur "install".
+Gardez les autres options par défaut, puis cliquez sur "install". Le server redémarera automatiquement après cette opération.
+
+# 3. Gestion de l’AD avec la console ADUC
+
+- Ouvrir la console “Active Directory Users and Computer", dans 'Tools'.
+
+![image](https://i.goopics.net/z56ptx.png)
+
+- Création des orginazational units (ou).
+
+![image](https://i.goopics.net/85tpy9.png)
+
+Créez trois OU nommées respectivement: utilisateurs, groupes, ordinateurs.
+
+- Création d'un utilisateur
+
+![image](https://i.goopics.net/68cmi5.png)
+![image](https://i.goopics.net/6do1f5.png)
+
+Entrez votre mot de passe, puis cliquez sur finish
+
+- Création d'un groupe
+
+![image](https://i.goopics.net/jpdsai.png)
+![image](https://i.goopics.net/am11dp.png)
+
+- Ajouter un utilisateur au groupe
+
+![image](https://i.goopics.net/5sjfz5.png)
+![image](https://i.goopics.net/5n4jyy.png)
+![image](https://i.goopics.net/w2c7lf.png)
+
+Cliquez sur OK, puis Apply, puis OK
+
+## Ajout d'une VM
+
+Ajoutez une machine virtuelle Windows (poste client) dans le même sdomaine que
+votre AD. Configurez-lui le serveur AD comme serveur DNS.
+
+Vous devriez alors pouvoir le retrouver dans la console ADUC. Déplacez-le dans l’OU
+“ordinateurs”.
+
+Vérifiez que vous savez vous connecter sur ce poste client avec votre compte
+d’administrateur de domaine : ce dernier est normalement administrateur sur toutes les
+machines ajoutées au domaine.
