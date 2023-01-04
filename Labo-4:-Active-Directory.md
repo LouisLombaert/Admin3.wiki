@@ -73,3 +73,32 @@ Il faut arrêter l'ESX afin de modifier ce paramètre, redémarrez-le un fois ce
    Cliquer ensuite sur "change time zone"
 
 ![image](https://i.goopics.net/3cxcn8.png)
+
+- Configurer une addresse ip statique 
+
+![image](https://i.goopics.net/x8yy2e.png)
+![image](https://i.goopics.net/riznxh.png)
+
+Cliquer sur internet protocol v4, puis properties
+
+![image](https://i.goopics.net/281pke.png)
+
+- Configuration des roles
+
+![image](https://i.goopics.net/yop13m.png)
+
+Gardez les options par défaut
+
+![image](https://i.goopics.net/h43214.png)
+![image](https://i.goopics.net/2djklk.png)
+![image](https://i.goopics.net/xfllt9.png)
+
+Laissez le reste des options par défaut
+
+- Promouvoir votre serveur en tant que domain controller 
+
+![image](https://i.goopics.net/dsumtr.png)
+![image](https://i.goopics.net/v11vei.png)
+![image](https://i.goopics.net/3pima4.png)
+
+Gardez les autres options par défaut, puis cliquez sur "install".
