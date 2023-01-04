@@ -137,7 +137,7 @@ Cliquez sur OK, puis Apply, puis OK
 
 ## Ajout d'une VM
 
-Ajoutez une machine virtuelle Windows (poste client) dans le même sdomaine que
+Ajoutez une machine virtuelle Windows (poste client) dans le même domaine que
 votre AD. Configurez-lui le serveur AD comme serveur DNS.
 
 Vous devriez alors pouvoir le retrouver dans la console ADUC. Déplacez-le dans l’OU
