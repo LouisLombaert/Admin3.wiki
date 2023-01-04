@@ -44,8 +44,6 @@ Créez une nouvelle machine virtuelle. Attribuez-lui 2 cœurs, 2Go de RAM, 60Go 
 
 Lors de l’installation, choisissez la version standard de Windows Server avec l’option « Desktop Expérience » afin de bénéficier d’une interface graphique.
 
-- Installation de VMware Tools
-
 - ! Attention, afin de mettre sous tension, il faut activer la virtualisation au se invités sur l'ESX hôte 
 
 ![image](https://i.goopics.net/4lzj8b.png)
