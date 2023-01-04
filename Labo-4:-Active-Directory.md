@@ -58,3 +58,18 @@ Il faut arrêter l'ESX afin de modifier ce paramètre, redémarrez-le un fois ce
 - Démarrez ensuite la machine virtuelle (DC-1.1). Lors de l'installation, choisissez la version standard avec "Desktop Experience"
 
 ![image](https://i.goopics.net/rflin7.png)
+
+- Un fois l'installation terminée, nous pouvons commencer par changer le nom du serveur. Pour cela, il faut nous rendre dans "server manager" (au démarrage de la VM, nous y arrivons automatiquement).
+
+- Dans "Local Server", cliquez sur "Computer name".
+
+![image](https://i.goopics.net/q5rqhd.png)
+![image](https://i.goopics.net/jet965.png)
+
+- Changez ensuite le fuseau horaire
+
+![image](https://i.goopics.net/wtprqp.png)
+
+   Cliquer ensuite sur "change time zone"
+
+![image](https://i.goopics.net/3cxcn8.png)
