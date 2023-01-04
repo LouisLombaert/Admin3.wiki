@@ -51,12 +51,12 @@ Lors de l’installation, choisissez la version standard de Windows Server avec 
 ![image](https://i.goopics.net/4lzj8b.png)
 ![image](https://i.goopics.net/wr3ama.png)
 
-il faut arrêter l'ESX afin de modifier ce paramètre, redémarrez-le un fois cette opération faite.
+Il faut arrêter l'ESX afin de modifier ce paramètre, redémarrez-le un fois cette opération faite.
 
 - Dans le vCenter, cliquez sur vôtre machine nouvellement créer, puis cliquer sur 'Instalation de VMware Tools'.
 
 ![image](https://i.goopics.net/srnrsu.png)
 
-- Démarer ensuite la machine virtuelle (DC-1.1). Lors de l'installation, choisissez la version standard avec "Desktop Experience"
+- Démarrez ensuite la machine virtuelle (DC-1.1). Lors de l'installation, choisissez la version standard avec "Desktop Experience"
 
 ![image](https://i.goopics.net/rflin7.png)
