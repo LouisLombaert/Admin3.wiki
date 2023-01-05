@@ -140,6 +140,8 @@ Cliquez sur OK, puis Apply, puis OK
 Ajoutez une machine virtuelle Windows (poste client) dans le même domaine que
 votre AD. Configurez-lui le serveur AD comme serveur DNS.
 
+Voir ci-dessus afin de savoir comment créer votre machine et adapter les configuration.
+
 Vous devriez alors pouvoir le retrouver dans la console ADUC. Déplacez-le dans l’OU
 “ordinateurs”.
 
