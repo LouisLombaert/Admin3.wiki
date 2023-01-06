@@ -134,6 +134,20 @@ Vous pouvez exécuter ce script avec la commande:  `powershell <chemin_vers_scri
         }
     }
 
+# Sources
 
+https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-aduser?view=windowsserver2022-ps
+
+https://learn.microsoft.com/fr-fr/powershell/module/microsoft.powershell.core/about/about_scripts?view=powershell-7.3
+
+https://serverfault.com/questions/581383/new-aduser-path-syntax
+
+https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-aduser?view=windowsserver2022-ps
+
+https://learn.microsoft.com/en-us/powershell/module/activedirectory/disable-adaccount?view=windowsserver2022-ps
+
+https://learn.microsoft.com/en-us/powershell/module/activedirectory/unlock-adaccount?view=windowsserver2022-ps
+
+https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-aduser?view=windowsserver2022-ps
 
 
