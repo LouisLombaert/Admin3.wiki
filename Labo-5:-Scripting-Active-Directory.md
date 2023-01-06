@@ -1,7 +1,7 @@
 # Script 1: Créer des comptes utilisateurs Active Directory
 
 Ce premier script consiste à créer un utilisateur à partir d'un fichier CSV. Voici la structure de ce fichier: userName; firstName; lastName; password.
-Vous pouvez exécuter ce script avec la commande:  `powershell <chemin_vers_script.ps1> <chemine_vers_csv.csv>`
+Vous pouvez exécuter ce script avec la commande:  `powershell <chemin_vers_script.ps1> <chemin_vers_csv.csv>`
 
     # Import the active directory module
     Import-Module ActiveDirecctory
@@ -18,12 +18,13 @@ Vous pouvez exécuter ce script avec la commande:  `powershell <chemin_vers_scri
 
         if (Get-ADUser -F { SamAccountName -eq $username }){
             # if the user already exists
+
             Write-Warning "This user ($username) already exist !"
         }
         else{
             # if the user does not exist 
+
             New-ADUser `
-                # -UserPrincipalName "$username@<domain>" `
                 -Name "$firstname $lastname" `
                 -GivenName $firstname `
                 -Surname $lastname `
@@ -41,18 +42,97 @@ Vous pouvez exécuter ce script avec la commande:  `powershell <chemin_vers_scri
     }
 
 
-
-
-
- 
-
-
 # Script 2: Désactiver automatiquement des comptes utilisateurs AD
+
+Ce second script consiste à désactiver un utilisateur à partir d'un fichier CSV. Voici la structure de ce fichier: userName (une seule colonne)
+Vous pouvez exécuter ce script avec la commande:  `powershell <chemin_vers_script.ps1> <chemin_vers_csv.csv>`
+
+    # Import the active directory module
+    Import-Module ActiveDirecctory
+
+    # Import the data from the csv file
+    $usersData = Import-CSV -Path $args[0] -Delimiter ";" -Encoding UTF8
+
+
+    foreach ($user in $usersData) {
+        $username =  $user.userName
+
+        if (Get-ADUser -F { SamAccountName -eq $username } -SearchBase "OU=utilisateurs,DC=L1-1,DC=lab"){ #specifies the name and the AD path
+            # if the user exist
+
+            Disable-ADAcount -Identity $username
+            Write-output("This user's account ($username) has been disabled.")
+        }
+        else{
+            # if the user does not exist
+            
+            Write-Warning "User $username does not exist !"
+            
+        }
+    }
 
 # Script 3: Déloquer un compte utilisateur
 
+Ce troisième script consiste à débloquer le compte d'un utilisateur à partir d'un fichier CSV. Voici la structure de ce fichier: userName (une seule colonne)
+Vous pouvez exécuter ce script avec la commande:  `powershell <chemin_vers_script.ps1> <chemin_vers_csv.csv>`
+
+    # Import the active directory module
+    Import-Module ActiveDirecctory
+
+    # Import the data from the csv file
+    $usersData = Import-CSV -Path $args[0] -Delimiter ";" -Encoding UTF8
+
+
+    foreach ($user in $usersData) {
+        $username =  $user.userName
+
+        if (Get-ADUser -F { SamAccountName -eq $username } -SearchBase "OU=utilisateurs,DC=L1-1,DC=lab"){ #specifies the name and the AD path
+            # if the user exists
+
+            Unlock-ADAcount -Identity $username
+            Write-output("This user's account ($username) has been unlocked.")
+        }
+        else{
+            # if the user does not exist
+            
+            Write-Warning "User $username does not exist !"
+            
+        }
+    }
+
+
 # Script 4: Modifier automatiquement des informations sur des comptes utilisateur
 
+Ce dernier script consiste à modifier les données d'un utilisateur à partir d'un fichier CSV. Voici la structure de ce fichier: userName; newFirstName; newLastName; newLastName.
+Vous pouvez exécuter ce script avec la commande:  `powershell <chemin_vers_script.ps1> <chemin_vers_csv.csv>`
+
+    # Import the active directory module
+    Import-Module ActiveDirecctory
+
+    # Import the data from the csv file
+    $usersData = Import-CSV -Path $args[0] -Delimiter ";" -Encoding UTF8
+
+
+
+    foreach ($user in $usersData) {
+        $username =  $user.userName
+        $newfirstname =  $user.newFirstName
+        $newlastname =  $user.newLastName
+        $newusername =  $user.newUserName
+
+        if (Get-ADUser -F { SamAccountName -eq $username }  -SearchBase "OU=utilisateurs,DC=L1-1,DC=lab"){
+            # if the user already exists
+
+            Set-ADAcount -Identity $username -SAMAccountName $newusername -GivenName $newfirstname -Surname $newlastname
+            Write-output("This user ($username) has been updated.")
+        }
+        else{
+            # if the user does not exist 
+            
+            Write-Warning "User $username does not exist !"
+            
+        }
+    }
 
 
 
