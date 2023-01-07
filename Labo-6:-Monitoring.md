@@ -23,6 +23,7 @@ On remarque que cette commande retourne des informations pour touts les OIDs sou
 En remontant chaque index dans la hiérarchie jusqu'à sysDescr, on obtient l'OID: .1.3.6.1.2.1.1.1. 
 
 Il nous suffit donc d'exécuter cette commande:
+
      snmpwalk -v 2c -c public 10.0.0.201 .1.3.6.1.2.1.1.1 //afin de cibler la bonne OD
 
 Voici ce qu'elle nous retourne:
