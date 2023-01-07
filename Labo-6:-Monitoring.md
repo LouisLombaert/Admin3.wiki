@@ -13,7 +13,9 @@ SNMP (Simple Network Management Protocol) est un protocole de couche applicatif.
 
 Afin de récupérer tout les OIDs afin de récupérer tous les OIDs présent dans la sous-arborescence.
 Commençons par exécuter la commande suivante:
- `snmpwalk -v 2c -c public 10.0.0.201 //les options -v et -2c servent respectivement à définir la version d'SNMP et le Community string`.
+
+     snmpwalk -v 2c -c public 10.0.0.201 //les options -v et -2c servent respectivement à définir la version d'SNMP et le Community string
+
 On remarque que cette commande retourne des informations pour touts les OIDs sous-jacents, ce qui n'est pas bon. Il faudrait idéalement retrouver les informations d'une OID précise. Cette OID existe et se nomme sysDescr. 
 
 ![image](https://irp.nain-t.net/lib/exe/fetch.php/215snmp:mib.png?w=250&tok=2cf431)
@@ -21,7 +23,7 @@ On remarque que cette commande retourne des informations pour touts les OIDs sou
 En remontant chaque index dans la hiérarchie jusqu'à sysDescr, on obtient l'OID: .1.3.6.1.2.1.1.1. 
 
 Il nous suffit donc d'exécuter cette commande:
-`snmpwalk -v 2c -c public 10.0.0.201 .1.3.6.1.2.1.1.1 //afin de cibler la bonne OD`
+     snmpwalk -v 2c -c public 10.0.0.201 .1.3.6.1.2.1.1.1 //afin de cibler la bonne OD
 
 Voici ce qu'elle nous retourne:
 
