@@ -18,7 +18,7 @@ Commençons par exécuter la commande suivante:
 
 On remarque que cette commande retourne des informations pour touts les OIDs sous-jacents, ce qui n'est pas bon. Il faudrait idéalement retrouver les informations d'une OID précise. Cette OID existe et se nomme sysDescr. 
 
-![image](https://irp.nain-t.net/lib/exe/fetch.php/215snmp:mib.png?w=250&tok=2cf431)
+![image](https://i.goopics.net/xpqf6q.png)
 
 En remontant chaque index dans la hiérarchie jusqu'à sysDescr, on obtient l'OID: .1.3.6.1.2.1.1.1. 
 
