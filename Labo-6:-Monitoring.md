@@ -40,5 +40,66 @@ Il existe plusieurs méthodes pour installer LibreNMS sur notre machine. Nous av
 ### Installation de Docker
 Nous devons donc commencer par l'installation de Docker. 
 
+- Si d'anciennes versions de Docker sont installer, il est nécessaire de les désinstaller avec la commande suivante:
+
+     sudo apt-get remove docker docker-engine docker.io containerd runc
+
+- Installez les dépendances
+
+     sudo apt-get update  // mettre à jour les packages
+
+     sudo apt-get install  curl apt-transport-https ca-certificates software-properties-common
+
+
+- Ajouter la clé GPG 
+     sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+
+- Ajouter le dépôt 
+     sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+
+- Mettre ensuite à jour les informations du dépot
+     sudo apt update
+
+- Installer ensuite Docker
+     sudo apt install docker-ce
+
+- Vérifier le statut
+     sudo systemctl status docker
+
+Docker est maintenant installer sur notre machine !
+
+Afin de réaliser de réaliser ce labo, il sera aussi nécessaire d'utiliser docker-compose. Voici comment l'installer:
+
+- Télecharger Docker Compose
+     sudo curl -L "https://github.com/docker/compose/releases/download/1.26.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+
+- Changer les autorisations pour que la commande docker-compose soit exécutable
+     sudo chmod +x /usr/local/bin/docker-compose
+
+- Vous pouvez vérifier que l'installation c'est bien déroulée grâce à la commande:
+     docker-compose --version
+
+### Installation de LibreNMS
+
+- Télécharger et dézipper le fichier
+    mkdir librenms //création du dossier librenms
+    cd librenms //s'y déplacer
+    sudo wget https://github.com/librenms/docker/archive/refs/heads/master.zip // télécharger le fichier .zip
+    sudo unzip master.zip //le dézipper
+    cd docker-master/examples/compose 
+
+- Déffinissez un nouveau mot de passe MySQL dans le fichier .env (dans le bon fichier)
+
+    nano .env 
+
+- Lancer le Docker-compose
+
+    docker-compose up -d
+
+
+
+
+
+
 
 
