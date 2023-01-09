@@ -75,11 +75,11 @@ Vérifier le statut
 
      sudo systemctl status docker
 
-Docker est maintenant installer sur notre machine !
+Docker est maintenant installé sur notre machine !
 
 Afin de réaliser de réaliser ce labo, il sera aussi nécessaire d'utiliser docker-compose. Voici comment l'installer:
 
-Télecharger Docker Compose
+Télécharger Docker Compose
 
      sudo curl -L "https://github.com/docker/compose/releases/download/1.26.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 
@@ -93,15 +93,15 @@ Vous pouvez vérifier que l'installation c'est bien déroulée grâce à la comm
 
 ### Installation de LibreNMS
 
-Télécharger et dézipper le fichier
+Télécharger et dézippez le fichier
 
     mkdir librenms //création du dossier librenms
     cd librenms //s'y déplacer
-    sudo wget https://github.com/librenms/docker/archive/refs/heads/master.zip // télécharger le fichier .zip
+    sudo wget https://github.com/librenms/docker/archive/refs/heads/master.zip // téléchargez le fichier .zip
     sudo unzip master.zip //le dézipper
     cd docker-master/examples/compose 
 
-Définissez un nouveau mot de passe MySQL dans le fichier .env (dans le bon fichier)
+Définisser un nouveau mot de passe MySQL dans le fichier .env (dans le bon fichier)
 
     nano .env 
 
@@ -110,7 +110,13 @@ Lancer le Docker-compose
     docker-compose up -d
 
 
-Entrez ensuite l'adresse de notre serveur dans la barre de recherche
+Entrer ensuite l'adresse de notre serveur dans la barre de recherche
+
+- Commencer par vous créer un compte avec un username, mot de passe et adresse email
+
+- Ajouter l'addresse ip du périphérique à gérer
+
+- Ajouter et paramétrer ensuite une alerte pour ce même périphérique 
 
 
 # Approfondissement
