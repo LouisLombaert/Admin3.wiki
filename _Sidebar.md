@@ -3,3 +3,4 @@
 - [Labo 3](https://github.com/LouisLombaert/Admin3/wiki/Labo-3)
 - [Labo 4](https://github.com/LouisLombaert/Admin3/wiki/Labo-4:-Active-Directory)
 - [Labo 5](https://github.com/LouisLombaert/Admin3/wiki/Labo-5:-Scripting-Active-Directory)
+- [Labo 6](https://github.com/LouisLombaert/Admin3/wiki/Labo-6:-Monitoring)
