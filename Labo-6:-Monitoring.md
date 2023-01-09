@@ -97,7 +97,7 @@ Télécharger et dézipper le fichier
     sudo unzip master.zip //le dézipper
     cd docker-master/examples/compose 
 
-Déffinissez un nouveau mot de passe MySQL dans le fichier .env (dans le bon fichier)
+Définissez un nouveau mot de passe MySQL dans le fichier .env (dans le bon fichier)
 
     nano .env 
 
