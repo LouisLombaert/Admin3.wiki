@@ -141,11 +141,48 @@ L'objectif principal de cette nouvelle de cette nouvelle version est de corrigé
 
 - USM (User-based Security Model): Afin d'éviter les attaques, l'authentification (du côté de l'utilisateur), permet d'éviter la corruption des paquets en cours de transmission. Elle oblige également l'expéditeur de valider son mot de passe. Le chiffrement empêche la lecture des informations transmises. Enfin, l’estampillage du temps empêche la duplication d'un paquet. 
 
-- VACM (View- based Access Control Model)
+- VACM (View- based Access Control Model): Celui-ci permet de contrôler l'accès en lecture et en écriture aux MIB.
 
 
  
 ## SNMP Traps
+
+Les traps SNMP sont les messages envoyés par l'agent SNMP vers le manager quand un problème doit être signalé. Il s'agit du type de messages SNMP le plus fréquent. Contrairement aux autres messages, les traps SNMP sont directement envoyé par l'agent sans être initiés par le manager. Voici les deux méthodes d'envoi de traps SNMP:
+
+- Utilisation des “granular traps”. Ceux-ci possèdent chacun un OID, ce qui permet de les identifier. Les informations sur l'alerte peuvent donc être retrouvé dans le MIB grâce à cet OID.
+
+- Incorporer les données d’alerte dans les traps. Toutes les informations sont contenues dans le trap, sous le format "clé:valeur" (comme du JSON, par exemple)
+
+
+# Sources
+
+https://www.manageengine.com/fr/network-monitoring/what-is-snmp.html
+
+https://rdr-it.com/ubuntu-installer-configurer-service-snmp/
+
+https://www.dpstele.com/snmp/what-does-oid-network-elements.php
+
+https://linux.die.net/man/1/snmpcmd
+
+https://fr.wikipedia.org/wiki/Simple_Network_Management_Protocol
+
+https://www.paessler.com/fr/it-explained/snmp
+
+https://www.frameip.com/snmp/
+
+https://irp.nain-t.net/doku.php/215snmp:40_les_mibs
+
+https://docs.librenms.org/Installation/Install-LibreNMS/#closing
+
+https://www.hostinger.fr/tutoriels/installer-docker-sur-ubuntu
+
+https://www.digitalocean.com/community/tutorials/how-to-install-docker-compose-on-ubuntu-20-04-quickstart-fr
+
+https://nsrc.org/workshops/2017/afnog-nmf/presentations/snmp-nm-fr-2017.pdf
+
+https://www.dnsstuff.com/snmp-community-string#:~:text=Started%20SNMP%20Monitoring-,What%20Is%20an%20SNMP%20Community%20String%3F,delivered%20alongside%20a%20GET%20request.
+
+https://www.frameip.com/snmp/
 
 
 
