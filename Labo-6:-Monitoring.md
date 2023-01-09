@@ -123,7 +123,7 @@ Une MIB (Management Information Base) représente une collection d'OIDs qui sont
 
 ![image](https://i.goopics.net/vwrsfb.png)
 
-sourc: https://www.dpstele.com/snmp/what-does-oid-network-elements.php
+source: https://www.dpstele.com/snmp/what-does-oid-network-elements.php
 
 ## Authentification et community
 
