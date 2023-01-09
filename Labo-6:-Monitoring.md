@@ -111,6 +111,20 @@ Lancer le Docker-compose
 Entrez ensuite l'adresse de notre serveur dans la barre de recherche
 
 
+# Approfondissement
+
+## OID et MIB
+
+
+
+## Authentification et community
+
+
+
+## Les apports de SNMPv3
+
+
+## SNMP Traps
 
 
 
