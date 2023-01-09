@@ -19,6 +19,7 @@ Commençons par exécuter la commande suivante:
 On remarque que cette commande retourne des informations pour touts les OIDs sous-jacents, ce qui n'est pas bon. Il faudrait idéalement retrouver les informations d'une OID précise. Cette OID existe et se nomme sysDescr. 
 
 ![image](https://i.goopics.net/gbqw7d.png)
+
 source: https://sitelec.org/cours/caleca/snmp/la_mib.htm
 
 En remontant chaque index dans la hiérarchie jusqu'à sysDescr, on obtient l'OID: .1.3.6.1.2.1.1.1. 
@@ -120,6 +121,9 @@ Un OID (Object Identifier) identifie de manière unique une ressource (un "morce
 
 Une MIB (Management Information Base) représente une collection d'OIDs qui sont apparentés. Cette collection est normalisé et permet la lecture et l'écriture sur de éléments distant. Comme précisé ci-dessus, les OIDs sont organisé de manière hiérarchique dans une MIB. Chaque agent SNMP possède sa MIB. 
 
+![image](https://i.goopics.net/vwrsfb.png)
+
+sourc: https://www.dpstele.com/snmp/what-does-oid-network-elements.php
 
 ## Authentification et community
 
