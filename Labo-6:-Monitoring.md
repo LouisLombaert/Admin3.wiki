@@ -151,7 +151,7 @@ Les traps SNMP sont les messages envoyés par l'agent SNMP vers le manager quand
 
 ![image](https://i.goopics.net/vasht6.png)
 
-source: noction.com/blog/snmp-traps-expliques
+source: https://www.noction.com/blog/snmp-traps-expliques
 
 Voici les deux méthodes d'envoi de traps SNMP:
 
