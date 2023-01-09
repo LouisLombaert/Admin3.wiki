@@ -103,7 +103,7 @@ Vous pouvez exécuter ce script avec la commande:  `powershell <chemin_vers_scri
 
 # Script 4: Modifier automatiquement des informations sur des comptes utilisateur
 
-Ce dernier script consiste à modifier les données d'un utilisateur à partir d'un fichier CSV. Voici la structure de ce fichier: userName; newFirstName; newLastName; newLastName.
+Ce dernier script consiste à modifier les données d'un utilisateur à partir d'un fichier CSV. Voici la structure de ce fichier: userName; newFirstName; newLastName; newUserName.
 Vous pouvez exécuter ce script avec la commande:  `powershell <chemin_vers_script.ps1> <chemin_vers_csv.csv>`
 
     # Import the active directory module
