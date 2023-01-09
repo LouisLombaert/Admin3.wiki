@@ -147,7 +147,13 @@ L'objectif principal de cette nouvelle de cette nouvelle version est de corrigé
  
 ## SNMP Traps
 
-Les traps SNMP sont les messages envoyés par l'agent SNMP vers le manager quand un problème doit être signalé. Il s'agit du type de messages SNMP le plus fréquent. Contrairement aux autres messages, les traps SNMP sont directement envoyé par l'agent sans être initiés par le manager. Voici les deux méthodes d'envoi de traps SNMP:
+Les traps SNMP sont les messages envoyés par l'agent SNMP vers le manager quand un problème doit être signalé. Il s'agit du type de messages SNMP le plus fréquent. Contrairement aux autres messages, les traps SNMP sont directement envoyé par l'agent sans être initiés par le manager. 
+
+![image](https://i.goopics.net/vasht6.png)
+
+source: noction.com/blog/snmp-traps-expliques
+
+Voici les deux méthodes d'envoi de traps SNMP:
 
 - Utilisation des “granular traps”. Ceux-ci possèdent chacun un OID, ce qui permet de les identifier. Les informations sur l'alerte peuvent donc être retrouvé dans le MIB grâce à cet OID.
 
