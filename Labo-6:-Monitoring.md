@@ -48,6 +48,8 @@ Installez les dépendances
 
      sudo apt-get update  // mettre à jour les packages
 
+     sudo apt upgrade   // mise à jour
+
      sudo apt-get install  curl apt-transport-https ca-certificates software-properties-common
 
 
@@ -106,7 +108,7 @@ Lancer le Docker-compose
     docker-compose up -d
 
 
-
+Entrez ensuite l'adresse de notre serveur dans la barre de recherche
 
 
 
