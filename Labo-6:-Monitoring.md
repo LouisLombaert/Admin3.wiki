@@ -157,7 +157,7 @@ Voici les deux méthodes d'envoi de traps SNMP:
 
 - Utilisation des “granular traps”. Ceux-ci possèdent chacun un OID, ce qui permet de les identifier. Les informations sur l'alerte peuvent donc être retrouvé dans le MIB grâce à cet OID.
 
-- Incorporer les données d’alerte dans les traps. Toutes les informations sont contenues dans le trap, sous le format "clé:valeur" (comme du JSON, par exemple)
+- Incorporer les données d’alerte dans les traps. Toutes les informations sont contenues dans le trap, sous le format "clé:valeur" (comme du JSON, par exemple).
 
 
 # Sources
