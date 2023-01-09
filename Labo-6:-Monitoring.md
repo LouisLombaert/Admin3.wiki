@@ -8,7 +8,7 @@ SNMP (Simple Network Management Protocol) est un protocole de couche applicatif.
 
 ## Récuperer les informations sur l'hôte
 
-- snmpget -> permet de récuperer les informations d'un hôte OID (Object identifier). Un OID est une adresse unique qui identifie un périphérique.
+- snmpget -> permet de récuperer les informations d'un hôte OID (Object identifier). Un OID est une adresse unique qui identifie une ressource (voir ci-dessous).
 - snmpwalk -> Récupère toutes les variables de la sous-arborescence sous l'OID donné sont interrogées et leurs valeurs présentées à l'utilisateur.
 
 Afin de récupérer tout les OIDs afin de récupérer tous les OIDs présent dans la sous-arborescence.
@@ -18,7 +18,8 @@ Commençons par exécuter la commande suivante:
 
 On remarque que cette commande retourne des informations pour touts les OIDs sous-jacents, ce qui n'est pas bon. Il faudrait idéalement retrouver les informations d'une OID précise. Cette OID existe et se nomme sysDescr. 
 
-![image](https://i.goopics.net/xpqf6q.png)
+![image](https://i.goopics.net/gbqw7d.png)
+source: https://sitelec.org/cours/caleca/snmp/la_mib.htm
 
 En remontant chaque index dans la hiérarchie jusqu'à sysDescr, on obtient l'OID: .1.3.6.1.2.1.1.1. 
 
@@ -115,15 +116,31 @@ Entrez ensuite l'adresse de notre serveur dans la barre de recherche
 
 ## OID et MIB
 
+Un OID (Object Identifier) identifie de manière unique une ressource (un "morceau d'information"). Il se présente comme une suite de chiffre (par exemple: .1.3.6.1.2.1.1.1). La longueur de cette suit est variable. Cette suit est alloué de manière hiérarchique. Ainsi, l'unicité est garantie. Une OID peut être composé d'une valeur scalaire ou d'un tableau de valeurs.
+
+Une MIB (Management Information Base) représente une collection d'OIDs qui sont apparentés. Cette collection est normalisé et permet la lecture et l'écriture sur de éléments distant. Comme précisé ci-dessus, les OIDs sont organisé de manière hiérarchique dans une MIB. Chaque agent SNMP possède sa MIB. 
 
 
 ## Authentification et community
 
+Pour SNMPv1 et SNMPv2, la seule méthode d'authentification existante est la community (voir ci-après), ce qui pose un gros problème de sécurité (pas de chiffrage, ...). SMPv3 a voulu corriger cette faille (voir apport de SNMPv3).
 
+Une community contient les informations d'identification de l'utilisateur (soit un ID, soit un mot de passe). Elle permet l'accès aux statistiques stockés dans un périphérique (router, ...). Voici les 3 types de commities:
+
+- **Lecture seule**: extraire des données en lecture d'un appareil distant
+- **lecture-écriture**: extraire des données en lecture et modifier les données d'un appareil distant
+- **Interruption SNMP**: envoyé lorsqu'un périphérique créé une interruption SNMP
 
 ## Les apports de SNMPv3
 
+L'objectif principal de cette nouvelle de cette nouvelle version est de corrigé les failles de sécurité de deux versions précédentes. Elle est basée sur deux concepts: 
 
+- USM (User-based Security Model): Afin d'éviter les attaques, l'authentification (du côté de l'utilisateur), permet d'éviter la corruption des paquets en cours de transmission. Elle oblige également l'expéditeur de valider son mot de passe. Le chiffrement empêche la lecture des informations transmises. Enfin, l’estampillage du temps empêche la duplication d'un paquet. 
+
+- VACM (View- based Access Control Model)
+
+
+ 
 ## SNMP Traps
 
 
